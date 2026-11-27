@@ -1,2 +1,2 @@
 # QLENZA
-Qlenza app
+Qlenza customer app
